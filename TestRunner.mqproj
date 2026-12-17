@@ -1,0 +1,107 @@
+﻿{
+  "format_version":1,
+  "platform"    :"mt5",
+  "program_type":"script",
+  "copyright"   :"QuotesMonitor",
+  "version"     :"1.00",
+  "description" :"Run all unit tests",
+  "output"      :"..\\..\\Scripts\\TestRunner.ex5",
+  "cpu_architecture" :"0",
+  "optimize"    :"1",
+  "fpzerocheck" :"1",
+  "tester_no_cache":"0",
+  "tester_everytick_calculate":"0",
+  "unicode_character_set":"0",
+  "static_libraries":"0",
+
+  "script":
+  {
+    "flags":"0"
+  },
+
+  "permissions":
+  {
+    "email":false,
+    "push":false,
+    "ftp":false,
+    "web_urls":
+    [
+    ]
+  },
+
+  "files":
+  [
+    {
+      "path":"Apps\\TestRunner.mq5",
+      "compile":true,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\SessionUtils.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\CalendarHolidays.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\FeedDelayUtils.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\TestHelper.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"UnitTests\\TestStockSessions\\Test_Crypto_24_7.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"UnitTests\\TestStockSessions\\Test_EU_Indices.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"UnitTests\\TestStockSessions\\Test_ForexMetals_24_5.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"UnitTests\\TestStockSessions\\Test_US_Stocks.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"UnitTests\\TestCalendarHolidays\\Test_CalendarHolidays.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"UnitTests\\TestFeedDelay\\Test_FeedDelay.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\CalendarUtils.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    }
+  ]
+}

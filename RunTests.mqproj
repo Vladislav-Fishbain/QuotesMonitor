@@ -108,6 +108,12 @@
       "compile":false,
       "enable":true,
       "relative_to_project":true
+    },
+    {
+      "path":"Include\\TestHelper.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
     }
   ]
 }

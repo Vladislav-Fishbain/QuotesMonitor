@@ -1,5 +1,5 @@
 #property strict
-#include "..\TestHelper.mqh"
+#include "..\..\Include\TestHelper.mqh"
 
 namespace TestCrypto
   {
