@@ -7,6 +7,8 @@
 #include "..\UnitTests\TestStockSessions\Test_US_Stocks.mqh"
 #include "..\UnitTests\TestCalendarHolidays\Test_CalendarHolidays.mqh"
 #include "..\UnitTests\TestFeedDelay\Test_FeedDelay.mqh"
+#include "..\UnitTests\TestJsonReflection\Test_JsonReflection.mqh"
+#include "..\UnitTests\TestSessionManager\Test_SessionManager.mqh"
 
 void OnStart()
   {
@@ -21,6 +23,8 @@ void OnStart()
    allOk &= TestUSStocks::Run();
    allOk &= TestCalendarHolidays::Run();
    allOk &= TestFeedDelay::Run();
+   allOk &= TestJsonReflection::Run();
+   allOk &= TestSessionManager::Run();
 
    Print("==================================================");
    if(allOk)

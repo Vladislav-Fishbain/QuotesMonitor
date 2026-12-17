@@ -43,6 +43,36 @@
       "compile":false,
       "enable":true,
       "relative_to_project":true
+    },
+    {
+      "path":"Include\\Security.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\SessionManager.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\FeedDelayUtils.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\SecurityDTO.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\JsonReflection.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
     }
   ]
 }

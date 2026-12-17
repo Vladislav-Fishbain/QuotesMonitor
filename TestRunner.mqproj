@@ -102,6 +102,36 @@
       "compile":false,
       "enable":true,
       "relative_to_project":true
+    },
+    {
+      "path":"UnitTests\\TestSessionManager\\Test_SessionManager.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"UnitTests\\TestJsonReflection\\Test_JsonReflection.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\SecurityDTO.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\JsonReflection.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"Include\\SessionManager.mqh",
+      "compile":false,
+      "enable":true,
+      "relative_to_project":true
     }
   ]
 }

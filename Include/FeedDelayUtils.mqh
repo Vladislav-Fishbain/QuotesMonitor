@@ -72,24 +72,31 @@ public:
       return m_cache[idx].delaySec;
      }
 
-   // Боевой метод: берёт живые данные символа из терминала
+   // Боевой метод: берёт живые данные символа из терминала через SymbolInfoTick
    int GetFeedDelaySec(const string sym)
      {
-      datetime srvNow  = TimeTradeServer();
-      datetime srvTick = (datetime)SymbolInfoInteger(sym, SYMBOL_TIME);
-      double   bid     = SymbolInfoDouble(sym, SYMBOL_BID);
-      double   ask     = SymbolInfoDouble(sym, SYMBOL_ASK);
-      bool     conn    = (bool)TerminalInfoInteger(TERMINAL_CONNECTED);
+      MqlTick lastTick;
+      if(!SymbolInfoTick(sym, lastTick) || lastTick.time <= 0)
+         return 0;
 
-      return EvaluateDelay(sym, srvNow, srvTick, bid, ask, conn);
+      datetime srvNow = TimeTradeServer();
+      if(srvNow <= 0)
+         return 0;
+
+      bool conn = (bool)TerminalInfoInteger(TERMINAL_CONNECTED);
+      return EvaluateDelay(sym, srvNow, lastTick.time, lastTick.bid, lastTick.ask, conn);
      }
 
    // Возвращает delay и реальное время тика на сервере (с компенсацией delay)
    int GetRealServerTickTime(const string sym, datetime &outRealServerTime)
      {
       int delay = GetFeedDelaySec(sym);
-      datetime srvTick = (datetime)SymbolInfoInteger(sym, SYMBOL_TIME);
-      outRealServerTime = (srvTick > 0) ? (srvTick + delay) : 0;
+      MqlTick lastTick;
+      if(SymbolInfoTick(sym, lastTick) && lastTick.time > 0)
+         outRealServerTime = lastTick.time + delay;
+      else
+         outRealServerTime = 0;
+         
       return delay;
      }
   };
