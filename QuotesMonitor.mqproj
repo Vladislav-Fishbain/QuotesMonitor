@@ -27,7 +27,7 @@
   "files":
   [
     {
-      "path":"QuotesMonitor.mq5",
+      "path":"Apps\\QuotesMonitor.mq5",
       "compile":true,
       "enable":true,
       "relative_to_project":true
@@ -40,48 +40,6 @@
     },
     {
       "path":"Include\\CalendarHolidays.mqh",
-      "compile":false,
-      "enable":true,
-      "relative_to_project":true
-    },
-    {
-      "path":"UnitTests\\TestRunner.mqh",
-      "compile":false,
-      "enable":true,
-      "relative_to_project":true
-    },
-    {
-      "path":"UnitTests\\TestHelper.mqh",
-      "compile":false,
-      "enable":true,
-      "relative_to_project":true
-    },
-    {
-      "path":"UnitTests\\TestStockSessions\\Test_Crypto_24_7.mqh",
-      "compile":false,
-      "enable":true,
-      "relative_to_project":true
-    },
-    {
-      "path":"UnitTests\\TestStockSessions\\Test_EU_Indices.mqh",
-      "compile":false,
-      "enable":true,
-      "relative_to_project":true
-    },
-    {
-      "path":"UnitTests\\TestStockSessions\\Test_ForexMetals_24_5.mqh",
-      "compile":false,
-      "enable":true,
-      "relative_to_project":true
-    },
-    {
-      "path":"UnitTests\\TestStockSessions\\Test_US_Stocks.mqh",
-      "compile":false,
-      "enable":true,
-      "relative_to_project":true
-    },
-    {
-      "path":"UnitTests\\TestCalendarHolidays\\Test_CalendarHolidays.mqh",
       "compile":false,
       "enable":true,
       "relative_to_project":true

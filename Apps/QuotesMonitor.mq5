@@ -1,17 +1,9 @@
 #property service
 #property script_show_inputs
-#include "Include\SessionUtils.mqh"
-#include "UnitTests\TestRunner.mqh"
+#include "..\Include\SessionUtils.mqh"
 
-enum ENUM_TEST_MODE
-  {
-   TEST_MODE_OFF,           // Выключено (сразу запуск сервиса)
-   TEST_MODE_STRICT_GATE,   // Прогнать тесты перед стартом (остановить сервис при ошибке)
-   TEST_MODE_ONLY_TESTS     // Только прогнать юнит-тесты и завершить работу
-  };
 
 // === НАСТРОЙКИ СЕРВИСА ===
-input ENUM_TEST_MODE TestMode = TEST_MODE_STRICT_GATE; // Режим запуска юнит-тестов
 input string SymbolsInput    = "XAUUSD, XAUEUR, EURUSD"; // Тикеры через запятую
 input string StateFileName   = "quotes_status.json";     // Имя JSON-файла
 input int    PollIntervalSec = 10;                       // Интервал обновления файла (сек)
@@ -96,24 +88,6 @@ void SaveStateAtomic(string fileName, string jsonContent)
 // Главный цикл фонового сервиса
 void OnStart()
   {
-   // 0. Этап прогона юнит-тестов перед стартом сервиса
-   if(TestMode != TEST_MODE_OFF)
-     {
-      bool testsPassed = UnitTests::RunAll();
-      
-      if(TestMode == TEST_MODE_ONLY_TESTS)
-        {
-         Print("[TEST] Прогон юнит-тестов завершён.");
-         return;
-        }
-        
-      if(!testsPassed && TestMode == TEST_MODE_STRICT_GATE)
-        {
-         Print("[CRITICAL] Юнит-тесты провалены! Запуск сервиса QuotesMonitor заблокирован.");
-         return;
-        }
-     }
-
    // 1. Принт при запуске
    PrintFormat("[START] Сервис QuotesMonitor запущен (интервал опроса: %d сек, окно: %d сек).", PollIntervalSec, WindowSec);
 
