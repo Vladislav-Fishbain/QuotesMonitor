@@ -5,6 +5,7 @@
 #include "TestStockSessions\Test_ForexMetals_24_5.mqh"
 #include "TestStockSessions\Test_US_Stocks.mqh"
 #include "TestCalendarHolidays\Test_CalendarHolidays.mqh"
+#include "TestFeedDelay\Test_FeedDelay.mqh"
 
 namespace UnitTests
   {
@@ -18,6 +19,7 @@ namespace UnitTests
       allOk &= TestForexMetals::Run();
       allOk &= TestUSStocks::Run();
       allOk &= TestCalendarHolidays::Run();
+	   allOk &= TestFeedDelay::Run();
 
       if(allOk)
          Print(">>> [SELF-TEST] УСПЕХ: Все тесты пройдены <<<");
