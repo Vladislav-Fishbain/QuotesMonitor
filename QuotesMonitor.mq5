@@ -181,8 +181,8 @@ void OnStart()
             SymbolSelect(exactSym, true);
             
          int secSinceOpen = 0;
-         bool sessionOpen = GetSessionStatusAtTime(exactSym, serverGmtOffset, secSinceOpen);
-         
+         bool sessionOpen = GetSessionStatusAtTime(exactSym, currentSrvTime, secSinceOpen);
+
          string idleStr = "null";
          string intervalStr = "null";
          
