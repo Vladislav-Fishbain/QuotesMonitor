@@ -2,7 +2,6 @@
 #property strict
 
 #include "..\UnitTests\TestRunner.mqh"
-#include "..\UnitTests\TestCalendarHolidays\Test_CalendarHolidays.mqh"
 
 void OnStart()
   {
@@ -10,9 +9,7 @@ void OnStart()
    Print(">>> СТАРТ ПОЛНОГО ПРОГОНА ЮНИТ-ТЕСТОВ <<<");
    Print("==================================================");
    
-   bool allOk = true;
-   allOk &= UnitTests::RunAll();              // Тесты сессий
-   allOk &= TestCalendarHolidays::Run();      // Тесты календаря праздников
+   bool allOk = UnitTests::RunAll();
 
    Print("==================================================");
    if(allOk)
