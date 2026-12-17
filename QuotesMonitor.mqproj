@@ -1,0 +1,25 @@
+﻿{
+  "platform": "mt5",
+  "program_type": "service",
+  "copyright": "QuotesMonitor",
+  "link": "",
+  "version": "1.00",
+  "description": "QuotesMonitor Service",
+  "optimize": "1",
+  "fpzerocheck": "1",
+  "tester_no_cache": "0",
+  "tester_everytick_calculate": "0",
+  "unicode_character_set": "0",
+  "static_libraries": "0",
+  "output": "..\\..\\Services\\QuotesMonitor.ex5",
+  "files": [
+    { "path": "QuotesMonitor.mq5", "compile": true, "relative_to_project": true },
+    { "path": "Include\\SessionUtils.mqh", "compile": false, "relative_to_project": true },
+    { "path": "UnitTests\\TestRunner.mqh", "compile": false, "relative_to_project": true },
+    { "path": "UnitTests\\TestHelper.mqh", "compile": false, "relative_to_project": true },
+    { "path": "UnitTests\\TestStockSessions\\Test_Crypto_24_7.mqh", "compile": false, "relative_to_project": true },
+    { "path": "UnitTests\\TestStockSessions\\Test_EU_Indices.mqh", "compile": false, "relative_to_project": true },
+    { "path": "UnitTests\\TestStockSessions\\Test_ForexMetals_24_5.mqh", "compile": false, "relative_to_project": true },
+    { "path": "UnitTests\\TestStockSessions\\Test_US_Stocks.mqh", "compile": false, "relative_to_project": true }
+  ]
+}
